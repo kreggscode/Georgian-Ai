@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Georgian Alphabets AI</string>
+    <string name="home">Home</string>
+    <string name="alphabets">Alphabets</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">AI Chat</string>
+    <string name="culture">Culture</string>
+</resources>
